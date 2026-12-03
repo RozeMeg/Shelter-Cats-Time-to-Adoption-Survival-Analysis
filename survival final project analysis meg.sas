@@ -385,7 +385,7 @@ scatter y=resschmale x=tte;
 run;
 
 proc sgplot data=outp;
-scatter y=resschunk x=tte;
+scatter y=resschunknown x=tte;
 run;
    
 proc sgplot data=outp;
@@ -397,15 +397,15 @@ scatter y=resschstraybrown x=tte;
 run;
 
 proc sgplot data=outp;
-scatter y=resschgray x=tte;
+scatter y=resschstraygray x=tte;
 run;
 
 proc sgplot data=outp;
-scatter y=resschtan x=tte;
+scatter y=resschstraytan x=tte;
 run;
 
 proc sgplot data=outp;
-scatter y=resschwhite x=tte;
+scatter y=resschstraywhite x=tte;
 run;
    
 proc sgplot data=outp;
